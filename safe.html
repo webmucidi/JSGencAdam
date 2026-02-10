@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Güvenli İnternet Günü - Site Güven Skoru</title>
+  <link rel="stylesheet" href="safe.css" />
+</head>
+<body>
+
+  <main class="kart">
+    <h1>10 Şubat Güvenli İnternet Günü</h1>
+    <p class="alt">Bir site seç — güvenilirlik skorunu ve ipuçlarını gör.</p>
+
+    <label class="etiket">Site seç</label>
+    <select id="siteSec">
+      <option value="banka">Banka Sitesi (örnek)</option>
+      <option value="e_ticaret">E-Ticaret (örnek)</option>
+      <option value="sosyal">Sosyal Medya</option>
+      <option value="oyun">Oyun / Hediye Vaadi</option>
+      <option value="haber">Haber Sitesi</option>
+      <option value="bilinmeyen">Bilinmeyen Link</option>
+    </select>
+
+    <div class="sonuc">
+      <div class="ust">
+        <h2 id="baslik">Seçim yap</h2>
+        <span id="rozet" class="rozet">-</span>
+      </div>
+
+      <div class="bar">
+        <div id="doluluk" class="doluluk"></div>
+      </div>
+
+      <p class="puan">Güven Skoru: <b id="puan">0</b>/100</p>
+
+      <ul id="uyarilar" class="liste"></ul>
+
+      <div class="ipucu">
+        <b>Hızlı Kontrol Listesi</b>
+        <ol>
+          <li>Adres çubuğundaki alan adına bak (yanlış yazım var mı?)</li>
+          <li>https ve kilit simgesini kontrol et</li>
+          <li>Şifreyi tekrar kullanma (her siteye farklı)</li>
+          <li>Şüpheli linke tıklama, doğrulamak için arama yap</li>
+          <li>2 Adımlı Doğrulama (2FA) aç</li>
+        </ol>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="safe.js"></script>
+</body>
+</html>
