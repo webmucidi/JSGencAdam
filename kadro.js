@@ -30,13 +30,11 @@ kadro.forEach(function(futbolcu, index){
 futbolcuListesi.addEventListener("change",futbolcuGoster);
 
 function futbolcuGoster(){
-    let secilen = this.value;
-    
-        let futbolcu = kadro[secilen];
-        futbolcuResmi.src = futbolcu.foti;
-        enerjiBar.style.width = futbolcu.guc + "%";
-        enerjiBar.style.backgroundColor = futbolcu.enerjiRenk;
-        aciklama.innerText = futbolcu.ad + " gücü: " + futbolcu.guc;
-    
+    let secilen = this.value; //Hangi futbolcunun seçildiğini aldık
+    let futbolcu = kadro[secilen]; //Seçilen futbolcunun bilgilerini veri havuzundan aldık
+    futbolcuResmi.src = futbolcu.foti; //Futbolcunun resmini değiştirdik
+    enerjiBar.style.width = futbolcu.guc + "%"; //Enerji barının genişliğini futbolcunun gücüne göre ayarladık
+    enerjiBar.style.backgroundColor = futbolcu.enerjiRenk;  //Enerji barının rengini futbolcunun enerji durumuna göre ayarladık
+    aciklama.innerText = futbolcu.ad + " gücü: " + futbolcu.guc; //Açıklama kısmına futbolcunun adını ve gücünü yazdırdık
 
 }
