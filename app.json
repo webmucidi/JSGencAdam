@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "JSGencAdam Kadro",
+    "slug": "jsgencadam-kadro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f0f0f0"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
